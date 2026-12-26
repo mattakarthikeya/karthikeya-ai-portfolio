@@ -1,0 +1,6 @@
+@keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 30px #9b7aff33; } 50% { box-shadow: 0 0 75px #9b7aff88; } }
+.profile-placeholder { animation: float 5s ease-in-out infinite; }
+.green-dot { animation: pulse 2s infinite; }
+.floating-label { animation: float 4s ease-in-out infinite; }

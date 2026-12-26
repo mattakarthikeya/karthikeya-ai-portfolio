@@ -1,0 +1,19 @@
+.hero { min-height: 680px; padding-top: 90px; padding-bottom: 90px; display: flex; align-items: center; justify-content: space-between; gap: 50px; }
+.hero-content { max-width: 600px; }
+.availability { display: inline-flex; align-items: center; gap: 10px; padding: 10px 15px; border: 1px solid var(--border-color); border-radius: 30px; font-size: 10px; letter-spacing: 1px; margin-bottom: 35px; color: var(--text-secondary); }
+.green-dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; box-shadow: 0 0 12px #4ade80; }
+.hero h1 { font-size: clamp(55px, 7vw, 85px); line-height: 1.08; letter-spacing: -4px; }
+.hero h2 { color: var(--accent-light); font-size: 17px; margin-top: 24px; margin-bottom: 0; letter-spacing: 0; }
+.hero-description { max-width: 480px; color: var(--text-secondary); line-height: 1.9; font-size: 14px; margin: 22px 0 30px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 15px; }
+.social-links { display: flex; gap: 22px; margin-top: 38px; color: var(--text-secondary); }
+.social-links a { transition: var(--transition); }
+.social-links a:hover { color: var(--accent-light); transform: translateY(-3px); }
+.hero-visual { width: 420px; height: 420px; position: relative; display: grid; place-items: center; flex-shrink: 0; }
+.hero-orbit { position: absolute; border: 1px solid #9b7aff55; border-radius: 50%; }
+.orbit-one { width: 390px; height: 390px; animation: rotate 18s linear infinite; }
+.orbit-two { width: 310px; height: 310px; border-style: dashed; animation: rotate 25s linear infinite reverse; }
+.profile-placeholder { width: 245px; height: 290px; border-radius: 120px 120px 35px 35px; background: linear-gradient(145deg, #30254b, #121827); border: 1px solid #9b7aff88; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 15px; color: var(--accent-light); box-shadow: 0 0 80px #9b7aff35; }
+.profile-placeholder h3 { font-size: 44px; }
+.profile-placeholder p { font-size: 10px; letter-spacing: 2px; }
+.floating-label { position: absolute; bottom: 35px; right: -15px; padding: 15px 20px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; font-size: 12px; }

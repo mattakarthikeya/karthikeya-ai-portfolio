@@ -1,0 +1,16 @@
+:root {
+  --bg-primary: #080b12;
+  --bg-secondary: #101624;
+  --bg-card: #151d2c;
+  --accent: #9b7aff;
+  --accent-light: #c4b5fd;
+  --accent-blue: #38bdf8;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --border-color: rgba(255,255,255,0.12);
+  --font-main: "Inter", sans-serif;
+  --radius: 16px;
+  --transition: 0.3s ease;
+  --section-padding: 100px;
+  --container-width: 1200px;
+}

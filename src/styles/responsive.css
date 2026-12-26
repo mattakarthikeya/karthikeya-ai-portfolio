@@ -1,0 +1,27 @@
+@media (max-width: 950px) {
+  .navbar { padding: 0 5%; }
+  .hero { flex-direction: column; text-align: center; }
+  .hero-content { margin: auto; }
+  .hero-description { margin-left: auto; margin-right: auto; }
+  .hero-actions, .social-links { justify-content: center; }
+  .hero-visual { margin: 30px auto; }
+}
+@media (max-width: 700px) {
+  .nav-contact { display: none; }
+  .menu-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 85px; left: 0; width: 100%; padding: 25px; background: var(--bg-secondary); flex-direction: column; text-align: center; border-bottom: 1px solid var(--border-color); }
+  .nav-links.active { display: flex; }
+  .about-grid, .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 55px; }
+  .hero-visual { margin: 30px auto; }
+  .section { padding: 70px 0; }
+}
+@media (max-width: 420px) {
+  .container { width: 90%; }
+  .hero-visual { transform: scale(.7); margin: -40px 0; }
+  .intro-avatar { width: 120px; height: 120px; }
+  .hero h1 { font-size: 45px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; }
+}
